@@ -1,4 +1,7 @@
 # MLOps (Machine Learning Operations)
+
+> **Credit:** This repository is a copy of [kyaiooiayk/MLOps-Machine-Learning-Operations](https://github.com/kyaiooiayk/MLOps-Machine-Learning-Operations). All credit for the original work goes to its authors and contributors.
+
 How to create, deploy and manage your ML projects. But what do we mean when we talk about model deployment? Training a ML model using a method of your choice. Writing a service using FastAPI for exposing the model through a service endpoint. Packaging the service into a Docker container. Deploying the Docker container to (AWS) Kubernetes Cluster to scale up the service.
 
 ![image](https://user-images.githubusercontent.com/89139139/148684996-107b35e5-7136-4842-a132-119db6ee48ce.png)
